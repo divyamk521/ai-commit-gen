@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: ai-commit-gen
+Version: 0.1.0
+Summary: Production-grade AI-powered Git commit message generator using Groq
+Author-email: Your Name <your@email.com>
+Requires-Python: >=3.11
+Requires-Dist: click
+Requires-Dist: gitpython
+Requires-Dist: rich
+Requires-Dist: python-dotenv
+Requires-Dist: groq

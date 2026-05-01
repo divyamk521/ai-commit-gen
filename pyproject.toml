@@ -1,0 +1,18 @@
+[project]
+name = "ai-commit-gen"
+version = "0.1.0"
+description = "Production-grade AI-powered Git commit message generator using Groq"
+authors = [
+    { name="Your Name", email="your@email.com" }
+]
+dependencies = [
+    "click",
+    "gitpython",
+    "rich",
+    "python-dotenv",
+    "groq"
+]
+requires-python = ">=3.11"
+
+[project.scripts]
+aicommit = "aicommit.cli:main"
